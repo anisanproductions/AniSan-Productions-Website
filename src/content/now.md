@@ -1,6 +1,6 @@
 ---
-lastdate: 11-28-2026
+lastdate: 12-2-2026
 ---
 
 # TODAY
-- near the finish line...
+- Last day for my life to end more ig
