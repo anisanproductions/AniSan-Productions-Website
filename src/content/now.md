@@ -1,6 +1,6 @@
 ---
-lastdate: 12-2-2026
+lastdate: 12-6-2026
 ---
 
 # TODAY
-- Last day for my life to end more ig
+- HELLO [PHOTOGRAPHY](https://anisanproductions.blogspot.com/2026/12/hihi-photography.html)
