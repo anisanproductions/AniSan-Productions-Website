@@ -1,6 +1,7 @@
 ---
-lastdate: 12-6-2026
+lastdate: 12-10-2026
 ---
 
 # TODAY
-- HELLO [PHOTOGRAPHY](https://anisanproductions.blogspot.com/2026/12/hihi-photography.html)
+- Hello. 
+- Witing for something to happen...
