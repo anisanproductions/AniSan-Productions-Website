@@ -9,7 +9,7 @@ import interests from '../assets/button-images/projects-interests.png';
 import listall from '../assets/button-images/projects-listall.png';
 import artifacts from '../assets/button-images/projects-artifacts.png';
 
-import { getCollection } from 'astro:content';
+/* import { getCollection } from 'astro:content';
 
 const productions = await getCollection('productions');
 
@@ -17,7 +17,7 @@ import ProductionRow from '../components/ProductionRow.astro';
 
 const Projects = productions
   .filter(production => production.data.type === 'project')
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()); */
 ---
 
 <MainLayout title="AniSan Productions | Projects">
@@ -41,11 +41,12 @@ const Projects = productions
         <a href="/all-productions"><img src={listall.src} alt="Image 5"></a>
     </div>
 
+    <!-- FOR WHEN MOST PROJECTS HAVE DESIGN
     <div class="productions-list">
         {Projects.map(production => (
           <ProductionRow production={production} colorint="#ffffff"/>
         ))}
-    </div>
+    </div> -->
 
 </MainLayout>
 

@@ -1,7 +1,6 @@
 ---
-lastdate: 12-10-2026
+lastdate: 12-17-2026
 ---
 
 # TODAY
-- Hello. 
-- Witing for something to happen...
+- my bad, hiatus part 2 until next week
