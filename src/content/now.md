@@ -1,6 +1,6 @@
 ---
-lastdate: 12-17-2026
+lastdate: 12-19-2026
 ---
 
 # TODAY
-- my bad, hiatus part 2 until next week
+- almost there...
