@@ -28,6 +28,18 @@ const { Content } = await render(poem);
 const d = new Date(poem.data.date);
 const formattedDate = `${d.getMonth() + 1}.${d.getDate()}.${d.getFullYear().toString().slice(-2)}`;
 
+const projectLinks = {
+  "El Sonido del Silencio": {
+    abbreviation: "ESDS",
+    url: "/projects/el-sonido-del-silencio"
+  },
+
+  "Forest's Dream Sonnet": {
+    abbreviation: "FDS",
+    url: "/projects/forests-dream-sonnet"
+  }
+};
+
 import favicon from "../poems/zephyrflowe.ico"
 ---
 
@@ -77,6 +89,10 @@ import favicon from "../poems/zephyrflowe.ico"
         .poem-date {
             opacity: 0.7;
         }
+        
+        .poem-project {
+            font-size: 15px
+        }
 
         a:link, a:visited, a:hover {
             color: rgb(255, 255, 255);
@@ -106,6 +122,15 @@ import favicon from "../poems/zephyrflowe.ico"
         <div class="poem-title">
             <strong>[{publishNumber}]</strong> <span class="poem-date">{formattedDate}</span> —
             <span class="poem-name" style="font-style: italic;">{poem.data.title}</span>
+            {
+              poem.data.project && projectLinks[poem.data.project] && (
+                <span class="poem-project">
+                  <a href={projectLinks[poem.data.project].url}>
+                    [{projectLinks[poem.data.project].abbreviation}]
+                  </a>
+                </span>
+              )
+            }
         </div>
 
         <div class="poem-text">
