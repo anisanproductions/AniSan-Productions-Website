@@ -21,7 +21,7 @@ Songs they made
 The same songs every day
 She's always next to him
 Always waiting for him
-And the doll want to be a singer
+And the doll wants to be a singer
 A real singer
 A real singer
 Sing to people, sing to the world
