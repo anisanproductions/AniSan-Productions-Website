@@ -1,6 +1,6 @@
 ---
-lastdate: 12-20-2026
+lastdate: 1-1-2026
 ---
 
 # TODAY
-- almost there...
+- ALMOST THERE, I CAN FEEL IT
