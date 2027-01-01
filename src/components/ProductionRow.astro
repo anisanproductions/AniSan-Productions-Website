@@ -7,7 +7,7 @@ const { production } = Astro.props;
 
 const { colorint } = Astro.props;
 
-const linkableStatuses = ["current", "future"];
+const linkableStatuses = ["current", "future", "finished"];
 const isStatusLink = linkableStatuses.includes(production.data.status);
 ---
 
