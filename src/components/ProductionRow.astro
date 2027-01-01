@@ -11,38 +11,43 @@ const linkableStatuses = ["current", "future", "finished"];
 const isStatusLink = linkableStatuses.includes(production.data.status);
 ---
 
-<div class="production-row">
-  <InterestIcon interest={production.data.mainInterest} />
+<div class="production-item">
+  <div class="production-row">
+    <InterestIcon interest={production.data.mainInterest} />
 
-  <span class="date">
-    ({production.data.date.toLocaleDateString()})
-  </span>
-
-  <!-- TYPE: Your code already links to /artifacts or /projects. 
-       Adding dynamic classes allows you to color them based on the type. -->
-  <a href={`/${production.data.type}s`} class={`type ${production.data.type}`}>
-    ({production.data.type})
-  </a>
-
-  <a href={production.data.url} class="title">
-    {production.data.title}
-  </a>
-
-  <!-- STATUS: Conditional rendering to make specific statuses links -->
-  {isStatusLink ? (
-    <a href={`/${production.data.status}`} class={`status ${production.data.status}`}>
-      ({production.data.status})
-    </a>
-  ) : (
-    <span class={`status ${production.data.status}`}>
-      ({production.data.status})
+    <span class="date">
+      ({production.data.date.toLocaleDateString()})
     </span>
-  )}
 
-  <div class="secondary-icons">
-    {production.data.secondaryInterests.map(interest => (
-      <InterestIcon interest={interest} />
-    ))}
+    <a href={`/${production.data.type}s`} class={`type ${production.data.type}`}>
+      ({production.data.type})
+    </a>
+
+    <a href={production.data.url} class="title">
+      {production.data.title}
+    </a>
+
+    {isStatusLink ? (
+      <a href={`/${production.data.status}`} class={`status ${production.data.status}`}>
+        ({production.data.status})
+      </a>
+    ) : (
+      <span class={`status ${production.data.status}`}>
+        ({production.data.status})
+      </span>
+    )}
+
+    <div class="secondary-icons">
+      {production.data.secondaryInterests.map(interest => (
+        <InterestIcon interest={interest} />
+      ))}
+    </div>
+
+    {production.data.info && (
+      <a href={production.data.info} class="info-link">
+        (info)
+      </a>
+    )}
   </div>
 </div>
 
@@ -92,5 +97,24 @@ const isStatusLink = linkableStatuses.includes(production.data.status);
   .secondary-icons {
     display: flex;
     gap: 5px;
+  }
+
+  .info-link {
+    color: var(--colorint);
+    font-size: 13px;
+  }
+
+  .production-item {
+    font-family: 'Aptos', sans-serif;
+    margin-bottom: 12px;
+  }
+
+  .description {
+    margin-left: 33px;
+    margin-top: 0px;
+    color: var(--colorint);
+    font-size: 13px; /* 10px can be hard to read; adjust to taste */
+    margin: 4px 0 0 0;
+    min-height: 1.2em; /* Reserves 1 line of height even when empty */
   }
 </style>

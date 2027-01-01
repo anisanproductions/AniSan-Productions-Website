@@ -46,6 +46,8 @@ const productions = defineCollection({
     blog: z.string().optional(),
 
     otherImages: z.array(z.string()).optional(),
+
+    info: z.string().optional(),
   }),
 });
 

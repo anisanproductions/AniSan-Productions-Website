@@ -1,7 +1,7 @@
 ---
 title: "Letters to Rachel"
 description: "I love my twin sister so much!"
-date: 10-07-2026
+date: 12-30-2026
 type: "project"
 status: "current"
 mainInterest: "Writing" 
